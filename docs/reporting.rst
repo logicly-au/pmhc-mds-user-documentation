@@ -159,6 +159,8 @@ The following tags can currently be used to filter data for reports:
 * `!br20 - Australian Government Mental Health Response to Bushfire <https://docs.pmhc-mds.com/data-specifications.html#current-system-tags>`_
 * `!covid19 - Episode occurred as result of COVID-19 pandemic <https://docs.pmhc-mds.com/data-specifications.html#historical-system-tags>`_
 * `!uaooh - Universal Aftercare data <https://docs.pmhc-mds.com/data-specifications.html#current-system-tags>`_
+* `!rhcpsychology - Rural Health Connect - psychology data <https://docs.pmhc-mds.com/data-specifications.html#current-system-tags>`_
+* `!rhcpsychiatry - Rural Health Connect - psychiatry <https://docs.pmhc-mds.com/data-specifications.html#current-system-tags>`_
 
 .. note::
    Local tags can not be used to filter standard reports.
