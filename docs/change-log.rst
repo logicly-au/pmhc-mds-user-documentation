@@ -3,6 +3,11 @@
 User Guide Change log
 =====================
 
+01/12/2026
+----------
+
+* Updated :ref:`system-report-tag-filter`
+
 23/10/2026
 ----------
 
